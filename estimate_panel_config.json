@@ -1,0 +1,22 @@
+{
+  "panel": {
+    "title": "Smart AI CAD 估價面板",
+    "default_material": "AL6061"
+  },
+  "material_options": [
+    {"value": "AL6061", "label": "AL6061 鋁合金"},
+    {"value": "S50C", "label": "S50C 碳鋼"},
+    {"value": "SKD11", "label": "SKD11 工具鋼"},
+    {"value": "SUS304", "label": "SUS304 不鏽鋼"}
+  ],
+  "demo_quote_facts": {
+    "schema_version": "0.1",
+    "source_id": "estimate_panel",
+    "units": "mm",
+    "qty": 1,
+    "volume_cm3": 120.0,
+    "envelope_mm": [80, 60, 25],
+    "holes": [{"diameter_mm": 6.0, "count": 4}],
+    "slots": []
+  }
+}
