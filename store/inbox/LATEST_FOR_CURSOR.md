@@ -3,7 +3,7 @@
 - 狀態: open
 - 類型: plugin_change
 - 負責: cursor
-- rev: 48
+- rev: 50
 
 ## 摘要
 協同修改: 你的任務
