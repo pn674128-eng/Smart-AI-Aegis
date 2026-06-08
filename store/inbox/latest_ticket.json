@@ -1,7 +1,7 @@
 {
-  "event": "updated",
+  "event": "discussion",
   "ticket_id": "tkt_f9f7a3af5b52",
-  "rev": 48,
+  "rev": 50,
   "status": "open",
   "type": "plugin_change",
   "summary": "協同修改: 你的任務",
@@ -20,5 +20,5 @@
       "facilitate": "ollama-aegis"
     }
   },
-  "updated_at": "2026-05-28T09:48:26Z"
+  "updated_at": "2026-06-08T16:35:58Z"
 }
